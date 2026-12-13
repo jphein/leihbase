@@ -7,6 +7,18 @@ catalog:
   pocketbase: ^0.26.9
   typescript: ^6.0.3
 
+# Patch-level security pins for transitive dependencies (image scan, 2026-12-13). The @intlify packages move in
+# lockstep with vue-i18n, so the whole family is pinned to the same release.
+overrides:
+  devalue: 5.9.3
+  source-map-js: 1.2.2
+  vue-i18n: 11.4.19
+  "@intlify/core": 11.4.19
+  "@intlify/core-base": 11.4.19
+  "@intlify/shared": 11.4.19
+  "@intlify/message-compiler": 11.4.19
+  "@intlify/devtools-types": 11.4.19
+
 allowBuilds:
   "@parcel/watcher": true
   esbuild: true
