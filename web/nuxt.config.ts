@@ -31,6 +31,7 @@ export default defineNuxtConfig({
     head: {
       title: "Leihbase",
       link: [
+        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
         { rel: "icon", type: "image/png", href: "/favicon-192x192.png" },
         { rel: "stylesheet", href: "/fonts/inter/inter.css" },
       ],
