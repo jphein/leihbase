@@ -7,6 +7,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **Dark mode:** the web app follows the visitor's `prefers-color-scheme`
+  setting. The light colours are unchanged. An instance style that sets its own
+  `--background-color` and `--text-color` keeps its palette in dark mode too.
+
 ## [2.7.0] - 2026-11-12
 
 ### Added
