@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <title>Leihbase</title>
+  <style>
+    .bg { fill: #ffdbc3; }
+    .mark { fill: #004156; stroke: #004156; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #004156; }
+      .mark { fill: #ffdbc3; stroke: #ffdbc3; }
+    }
+  </style>
+  <rect class="bg" width="192" height="192"/>
+  <path class="mark" stroke-width="26" stroke-linejoin="round" d="M126 59 Q142 95 124 134 Q86 126 59 97 Q89 69 126 59 Z"/>
+</svg>
